@@ -33,3 +33,7 @@ This page explains how to install Python and the Jupyter editor in your machine.
 ![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorldBefore.png)
 6. Click on the Run icon (the gray triangle above the editor). You should get:
 ![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorldAfter.png)
+
+--- 
+## Install KNIME
+_COMING SOON_
