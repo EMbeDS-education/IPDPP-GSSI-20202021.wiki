@@ -10,8 +10,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 # Course structure
 
 **Part 1, Andrea Vandin: _We first build our toolset_**
-- 01/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization: 1
-- 03/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization: 2
+- 01/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization 1
+- 03/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization 2
   - NumPy
   - Pandas
   - Simple application to official Italian COVID'19 data by Protezione Civile
