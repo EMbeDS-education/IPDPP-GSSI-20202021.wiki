@@ -33,6 +33,4 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 **Closing lecture, Daniele Licari, Andrea Vandin** 
 - 08/02/2022, 15:00-17:00: 
 - We will dynamically allocate the last class for
-  - Buffer/Spill overs?
   - [Knime](https://www.knime.com/): a graphical language for complex data analysis tasks?
-  - Project work?!
