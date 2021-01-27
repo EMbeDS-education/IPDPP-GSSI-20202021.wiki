@@ -10,24 +10,29 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 # Course structure
 
 **Part 1, Andrea Vandin: _We first build our toolset_**
-- 01/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization 1
-- 03/02/2022, 15:00-18:00: Advanced Libraries for data manipulation/visualization 2
-  - NumPy
-  - Pandas
-  - Simple application to official Italian COVID'19 data by Protezione Civile
-  - Simple application to Yahoo! Finance stock prices
+- Advanced Libraries for data manipulation/visualization
+  - When
+    - 01/02/2022, 15:00-18:00: Part  1
+    - 03/02/2022, 15:00-18:00: Part 2
+  - Topics
+    - NumPy
+    - Pandas
+    - Simple application to official Italian COVID'19 data by Protezione Civile
+    - Simple application to Yahoo! Finance stock prices
 
 **Part 2, Daniele Licari: _We apply our toolset on a case study_** ([Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic))) 
-- 05/02/2022, 15:00-18:00: Breast cancer diagnosis 1
-- 08/02/2022, 15:00-18:00: Breast cancer diagnosis 2
-  - Exploratory Data Analysis (data pre-processing, outliers detection, ...)
-  - Dimensionality Reduction (PCA)
-  - Clustering (K-means)
-  - Classification (of Benign and Malignant Breast Cancer)
+  - When
+    - 05/02/2022, 15:00-18:00: Breast cancer diagnosis 1
+    - 08/02/2022, 15:00-18:00: Breast cancer diagnosis 2
+  - Topics    
+      - Exploratory Data Analysis (data pre-processing, outliers detection, ...)
+      - Dimensionality Reduction (PCA)
+      - Clustering (K-means)
+      - Classification (of Benign and Malignant Breast Cancer)
   
-**Closing lecture: Daniele Licari, Andrea Vandin** 
+**Closing lecture, Daniele Licari, Andrea Vandin** 
 - 08/02/2022, 15:00-17:00: 
-  - We will dynamically allocate the last class for
-    - Buffer/Spill overs?
-    - [Knime](https://www.knime.com/): a graphical language for complex data analysis tasks?
-    - Project work?!
+- We will dynamically allocate the last class for
+  - Buffer/Spill overs?
+  - [Knime](https://www.knime.com/): a graphical language for complex data analysis tasks?
+  - Project work?!
