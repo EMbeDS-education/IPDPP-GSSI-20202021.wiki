@@ -4,5 +4,5 @@ This page collects the datasets used in the course.
 - Italian COVID'19 data by Protezione Civile
   - [National COVID'19 Data](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/dpc-covid19-ita-andamento-nazionale.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-andamento-nazionale/dpc-covid19-ita-andamento-nazionale.csv) on 26/01/2021)  
   - [Regional COVID'19 Data](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/dpc-covid19-ita-regioni.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-regioni/dpc-covid19-ita-regioni.csv) on 26/01/2021)
-- Titanic: [Excel](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/TITANIC.xlsx), [CSV](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/TITANIC.xlsx) ([_Description_](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/Titanic_data_description.docx))
+- Titanic: [Excel](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/TITANIC.xlsx), [CSV](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/TITANIC.csv) ([_Description_](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/Titanic_data_description.docx))
 
