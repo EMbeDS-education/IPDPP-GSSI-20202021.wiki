@@ -3,7 +3,12 @@ This website collects material for the [core PhD course ](https://sites.google.c
 - held at GSSI on 2020/2021 
 - by Daniele Licari and Andrea Vandin.
 
-The right-sidebar can be used to navigate pages related to the course, e.g., to access example datasets, to retrieve slides, or to get the jupyter notebooks used in class.
+The right-sidebar can be used to navigate pages related to the course, e.g., to 
+- access example datasets, 
+- to get the jupyter notebooks used in class.
+
+**Brief course description**
+- The course introduces students to data processing in Python. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer. The course concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
 
 ---
 
