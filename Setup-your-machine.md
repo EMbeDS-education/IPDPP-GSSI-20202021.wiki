@@ -52,7 +52,7 @@ This page explains how to install Python and the Jupyter editor in your machine.
 In KNIME Analytics Platform, go to File → Install KNIME Extensions. The *KNIME Python Integration* can be found under KNIME & Extensions or by entering Python Integration into the search box. Restart KNIME if necessary.
 
 2. **Find working Python environment used for the Jupyter notebooks**
-    - Launch jupyter and open  typing 
+    - Launch jupyter 
     - Click on the Python logo with name env_IPDPP_GSSI2021 (or on the one named Python 3)
     - Next to '[ ]:' type:<br /> 
      `import sys` <br />
