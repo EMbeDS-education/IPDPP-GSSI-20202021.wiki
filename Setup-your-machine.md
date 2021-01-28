@@ -59,10 +59,10 @@ Once you have these installed (and have restarted KNIME, if necessary)
  - Next to '[ ]:' type:<br /> 
      `import sys` <br />
      `sys.executable`
-![](wiki/knime_find_python.png)
+![Find Python](wiki/knime_find_python.png)
 3. Configure Python environment
 In KNIME go to"File→Preferences→KNIME→Python":
  - select *Python 3* by default
  - select *Manual* as Python environment configuration
  - set the path to Python 3 used for the Jupyter notebooks
-![](wiki/knime_set_python.png)
+![Set Python](wiki/knime_set_python.png)
