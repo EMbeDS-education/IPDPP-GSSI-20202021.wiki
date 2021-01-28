@@ -5,4 +5,5 @@ This page collects the datasets used in the course.
   - [National COVID'19 Data](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/dpc-covid19-ita-andamento-nazionale.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-andamento-nazionale/dpc-covid19-ita-andamento-nazionale.csv) on 26/01/2021)  
   - [Regional COVID'19 Data](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/dpc-covid19-ita-regioni.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-regioni/dpc-covid19-ita-regioni.csv) on 26/01/2021)
 - [Titanic](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/TITANIC.csv) ([_Description_](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/datasets/Titanic_data_description.docx))
+  - In order to make the datasets slightly more complex, we reverted 'Gender' to its String value. Think about how to preprocess it...
 
