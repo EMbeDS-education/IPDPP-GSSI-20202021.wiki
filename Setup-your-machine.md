@@ -59,10 +59,10 @@ Once you have these installed (and have restarted KNIME, if necessary)
  - Next to '[ ]:' type:<br /> 
      `import sys` <br />
      `sys.executable`
-![Find Python](wiki/knime_find_python.png)
+![Find Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/blob/main/wiki/knime_find_python.png)
 3. Configure Python environment
 In KNIME go to"File→Preferences→KNIME→Python":
  - select *Python 3* by default
  - select *Manual* as Python environment configuration
  - set the path to Python 3 used for the Jupyter notebooks
-![Set Python](wiki/knime_set_python.png)
+![Set Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/blob/main/wiki/knime_set_python.png)
