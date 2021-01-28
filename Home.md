@@ -1,9 +1,10 @@
 This website collects material for the [core PhD course ](https://sites.google.com/gssi.it/csgssi/ph-d-program/2020-2021?authuser=0)
 - **Introduction to Programming and Data Processing in Python** 
-- held at GSSI on 2020/2021 
-- by Daniele Licari and Andrea Vandin.
+- held on A.Y. 2020/2021 by Daniele Licari and Andrea Vandin
+- for the PhD Program in Computer Science at GSSI Gran Sasso Science Institute
 
-The right-sidebar can be used to navigate pages related to the course, e.g., to 
+Use the right-sidebar to 
+- find instructions on how to configure your machine
 - access example datasets, 
 - to get the jupyter notebooks used in class.
 
