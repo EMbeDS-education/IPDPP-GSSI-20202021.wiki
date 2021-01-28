@@ -32,6 +32,6 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
       - Classification (of Benign and Malignant Breast Cancer)
   
 **Closing lecture, Daniele Licari, Andrea Vandin** 
-- [Knime](https://www.knime.com/): a graphical language for complex data analysis tasks
+- [KNIME](https://www.knime.com/): a graphical language for complex data analysis tasks
   - When
     - 08/02/2021, 15:00-17:00
