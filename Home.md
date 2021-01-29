@@ -14,7 +14,7 @@ Use the right-sidebar to
 
 # Course structure
 
-**Part 1, Andrea Vandin: _We first build our toolset_**
+**Part 1: _We first build our toolset_**
 - Advanced Libraries for data manipulation/visualization
   - When
     - 01/02/2021, 15:00-18:00
@@ -25,7 +25,7 @@ Use the right-sidebar to
     - Simple application to official Italian COVID'19 data by Protezione Civile
     - Simple application to Yahoo! Finance stock prices
 
-**Part 2, Daniele Licari: _We apply our toolset on a case study_** 
+**Part 2: _We apply our toolset on a case study_** 
 - [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) 
   - When
     - 05/02/2021, 15:00-18:00
@@ -36,7 +36,7 @@ Use the right-sidebar to
       - Clustering (K-means)
       - Classification (of Benign and Malignant Breast Cancer)
   
-**Closing lecture, Daniele Licari, Andrea Vandin** 
+**Closing lecture** 
 - [KNIME](https://www.knime.com/): a graphical language for complex data analysis tasks
   - When
     - 08/02/2021, 15:00-17:00
