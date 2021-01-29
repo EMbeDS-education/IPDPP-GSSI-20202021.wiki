@@ -17,11 +17,32 @@ This page explains how to install Python and the Jupyter editor in your machine.
 2. Install jupyter typing `python3 -m pip install jupyterlab`
    * _NOTE: Use either `python3` or `python` according to step 4 above_
 3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
-4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
+<!--4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
    1. `python3 -m pip install ipykernel`
    2. `python3 -m ipykernel install --user --name=env_IPDPP_GSSI2021`
-   * _NOTE: This will help you maintaining a clean Python installation_
-5. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
+   * _NOTE: This will help you maintaining a clean Python installation_-->
+4. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
+
+### 5.[Optional] Install the Virtual Env and IPyKernel
+It is convenient to install ipykernel and to add a new kernel for this course. This will help you maintaining a clean Python installation
+This will help you maintaining a clean Python installation
+1.	Open a terminal/command prompt
+2.	Go to the project directory typing `cd the/project/directory`
+3.	Inside this folder create a new virtual environment:
+`python -m venv  env_ipdpp_gssi2021`
+4.	Then activate it:
+    -	Unix: `source env_ipdpp_gssi2021/bin/activate`
+    -	Windows: `env_ipdpp_gssi2021\Scripts\activate`
+5.	Now, from inside the environment install ipykernel using pip:
+pip install ipykernel
+6.	And now install a new kernel:
+`ipython kernel install --user --name=env_ipdpp_gssi2021`
+7.	Deactive the virtual environment
+    -	Unix: `source env_ipdpp_gssi2021/bin/deactivate`
+    -	Windows: `env_ipdpp_gssi2021\Scripts\deactivate.bat`
+
+At this point, you can start `jupyter lab`, create a new notebook and select the kernel that lives inside your environment.
+
 
 ## Test your system
 1. Open a terminal/command prompt
