@@ -28,6 +28,7 @@ It is convenient to install ipykernel and to add a new kernel for this course. T
 This will help you maintaining a clean Python installation
 1.	Open a terminal/command prompt
 2.	Go to the project directory typing `cd the/project/directory`
+        *Note: whitespace in root path of virtualenv breaks scripts*
 3.	Inside this folder create a new virtual environment:
 `python -m venv  env_ipdpp_gssi2021`
 4.	Then activate it:
