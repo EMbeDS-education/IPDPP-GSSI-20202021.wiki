@@ -1,1 +1,1 @@
-Please visit the page of interest or use the links in the right-sidebar
+Please visit the page of interest using the right-sidebar
