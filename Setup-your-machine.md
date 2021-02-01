@@ -24,8 +24,7 @@ This page explains how to install Python and the Jupyter editor in your machine.
 4. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
 
 ### 5.[Optional] Install the Virtual Env and IPyKernel
-It is convenient to install ipykernel and to add a new kernel for this course. This will help you maintaining a clean Python installation
-This will help you maintaining a clean Python installation
+It is convenient to install ipykernel and to add a new kernel for this course. This will help you maintaining a clean Python installation.
 1.	Open a terminal/command prompt
 2.	Go to the project directory typing `cd the/project/directory`
         *Note: whitespace in root path of virtualenv breaks scripts*
@@ -38,11 +37,11 @@ This will help you maintaining a clean Python installation
 pip install ipykernel
 6.	And now install a new kernel:
 `ipython kernel install --user --name=env_ipdpp_gssi2021`
-7.	Deactive the virtual environment
+7.	Deactivate the virtual environment
     -	Unix: `source env_ipdpp_gssi2021/bin/deactivate`
     -	Windows: `env_ipdpp_gssi2021\Scripts\deactivate.bat`
 
-At this point, you can start `jupyter lab`, create a new notebook and select the kernel that lives inside your environment.
+At this point, you can start `jupyter-lab`, create a new notebook and select the kernel that lives inside your environment.
 
 
 ## Test your system
