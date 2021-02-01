@@ -12,9 +12,9 @@ This page explains how to install Python and the Jupyter editor in your machine.
    3. Otherwise type `python --version`. You should get: `Python 3.8.6`
    4. Restart your machine
 
-## Install Jupyter
+## Install JupyterLab
 1. Open a terminal/command prompt 
-2. Install jupyter typing `python3 -m pip install jupyterlab`
+2. Install JupyterLab typing `python3 -m pip install jupyterlab`
    * _NOTE: Use either `python3` or `python` according to step 4 above_
 3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
 <!--4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
