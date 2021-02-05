@@ -13,6 +13,6 @@
   - [Modified in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/jupyter/jupyterNotebooks/inclass/Part2_BreastCancer2_Supervised_ML.ipynb)
 
 - For using the notebooks of Part 2, please download the following folders from the [code tab](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/tree/main/jupyter/jupyterNotebooks)
-  - **data** 
-  - **src**
-  - **img**
+  - *data* 
+  - *src*
+  - *img*
