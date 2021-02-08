@@ -11,6 +11,10 @@
 
 - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/jupyter/jupyterNotebooks/Part2_BreastCancer2_Supervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer2_Supervised_ML.ipynb)]
   - [Modified in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/jupyter/jupyterNotebooks/inclass/Part2_BreastCancer2_Supervised_ML.ipynb)
+  - Further links discussed in class:
+    - [Image Preprocessing](https://docs.opencv.org/master/dd/d49/tutorial_py_contour_features.html)
+    - [Dimensionality reduction  and K-means clustering for images](https://colab.research.google.com/drive/1Vuq7Amuzzhf5B4RdydxYbBoJNFOOAKYC#scrollTo=aGCPt51d3qYK)
+    - [Deep Learning](https://colab.research.google.com/github/fastai/fastai/blob/master/nbs/23_tutorial.vision.ipynb)
 
 - For using the notebooks of Part 2, please download the following folders from the [code tab](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/tree/main/jupyter/jupyterNotebooks)
   - *data* 
