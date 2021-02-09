@@ -22,6 +22,7 @@
   - [KNIME Learning website](https://www.knime.com/learning)
     - [Getting started guide](https://www.knime.com/getting-started-guide)
     - [Knime Overview](todo)
+  - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
   - KNIME Workflows
     - [Getting started](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/getting_started.knar)
     - [Winsconsin Breast Cancer Classifier](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/IPDP.knar)
