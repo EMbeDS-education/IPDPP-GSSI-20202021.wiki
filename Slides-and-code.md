@@ -16,7 +16,15 @@
     - [Dimensionality reduction  and K-means clustering for images](https://colab.research.google.com/drive/1Vuq7Amuzzhf5B4RdydxYbBoJNFOOAKYC#scrollTo=aGCPt51d3qYK)
     - [Deep Learning](https://colab.research.google.com/github/fastai/fastai/blob/master/nbs/23_tutorial.vision.ipynb)
 
+## Part 3: 
+- KNIME
+  - [KNIME Learning website](https://www.knime.com/learning)
+  - [Knime Overview](todo)
+  - [Archive with presented workflows](todo)
+
+---
 - For using the notebooks of Part 2, please download the following folders from the [code tab](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/tree/main/jupyter/jupyterNotebooks)
   - *data* 
   - *src*
   - *img*
+
