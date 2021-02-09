@@ -18,6 +18,7 @@
 
 ## Part 3: 
 - KNIME
+  - [KNIME Dowload website](https://www.knime.com/downloads)
   - [KNIME Learning website](https://www.knime.com/learning)
   - [Knime Overview](todo)
   - [Archive with presented workflows](todo)
