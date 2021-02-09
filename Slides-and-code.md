@@ -21,7 +21,8 @@
   - [KNIME Dowload website](https://www.knime.com/downloads)
   - [KNIME Learning website](https://www.knime.com/learning)
     - [Getting started guide](https://www.knime.com/getting-started-guide)
-    - [Knime Overview](todo)
+    - [Knime Overview](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/OverviewKnime.pdf)
+      - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
   - KNIME Workflows
     - [Getting started](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/getting_started.knar)
