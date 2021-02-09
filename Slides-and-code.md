@@ -25,9 +25,7 @@
       - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
     - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
-  - KNIME Workflows
-    - [Getting started](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/getting_started.knar)
-    - [Winsconsin Breast Cancer Classifier](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/IPDP.knar)
+  - [KNIME Workflows](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/IPDPP.knar)
 
 ---
 - For using the notebooks of Part 2, please download the following folders from the [code tab](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/tree/main/jupyter/jupyterNotebooks)
