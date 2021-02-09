@@ -22,7 +22,9 @@
   - [KNIME Learning website](https://www.knime.com/learning)
     - [Getting started guide](https://www.knime.com/getting-started-guide)
     - [Knime Overview](todo)
-  - [Archive with presented workflows](todo)
+  - KNIME Workflows
+    - [Getting started](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/IPDP.knar)
+      [Winsconsin Breast Cancer Classifier](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/IPDP.knar)
 
 ---
 - For using the notebooks of Part 2, please download the following folders from the [code tab](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/tree/main/jupyter/jupyterNotebooks)
